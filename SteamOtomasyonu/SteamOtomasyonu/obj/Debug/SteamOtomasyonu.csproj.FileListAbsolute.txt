@@ -1,0 +1,15 @@
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\bin\Debug\SteamOtomasyonu.exe.config
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\bin\Debug\SteamOtomasyonu.exe
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\bin\Debug\SteamOtomasyonu.pdb
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\obj\Debug\SteamOtomasyonu.csproj.AssemblyReference.cache
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\obj\Debug\SteamOtomasyonu.Properties.Resources.resources
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\obj\Debug\SteamOtomasyonu.csproj.GenerateResource.cache
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\obj\Debug\SteamOtomasyonu.csproj.CoreCompileInputs.cache
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\obj\Debug\SteamOtomasyonu.exe
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\obj\Debug\SteamOtomasyonu.pdb
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\obj\Debug\SteamOtomasyonu.Form1.resources
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\obj\Debug\SteamOtomasyonu.Form_AnaMenu.resources
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\obj\Debug\SteamOtomasyonu.Form_Oyunlar.resources
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\obj\Debug\SteamOtomasyonu.Form_Kullanicilar.resources
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\obj\Debug\SteamOtomasyonu.Form_Siparisler.resources
+C:\Users\Legion\source\repos\SteamOtomasyonu\SteamOtomasyonu\obj\Debug\SteamOtomasyonu.Form_KutuphaneYorum.resources
